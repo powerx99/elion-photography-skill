@@ -47,6 +47,9 @@ Pick one recipe per shot and state it; do not mix everything at once.
 - Selfie POV: 24 mm wide, arm's-length, slight high angle (his existing
   selfie look).
 - Instagram formats: 4:5 portrait for feed, 1:1 for profile, 9:16 story.
+- Aperture by shot size: f/1.8–2.0 headshot (eyelashes sharp, ears/hair
+  fall off), f/2.8–4 three-quarter (hands and waistband in focus),
+  f/4–5.6 full body (shoe and hem detail resolved).
 
 ### Lighting recipes
 
@@ -61,6 +64,22 @@ Pick one recipe per shot and state it; do not mix everything at once.
 - **Neon night**: teal/magenta practicals, rim light on blond hair,
   wet-street reflections. Night city mood.
 - **Overcast soft**: diffused daylight, low contrast, muted colours.
+- **Clamshell**: high centred key (beauty dish) plus a reflector or second
+  soft light under the lens angled up; luminous, almost shadowless beauty
+  light. Clean editorial close-ups, profile pictures.
+- **Book light**: large soft source bounced and diffused twice (bounce
+  board into diffusion) for effortless natural window feel in studio.
+  Soft romantic/daytime mood without harsh shadows.
+- **Hard light**: bare bulb or magnum reflector, crisp hard shadows,
+  high-fashion edge. Use sparingly for bold emo/editorial statements;
+  keep eyes lit, never let the shadow cut through both eyes.
+- **Loop light**: key slightly off-axis and above, small nose shadow
+  looping toward the cheek. The everyday flattering portrait pattern,
+  between butterfly and Rembrandt.
+- **Lighting ratio**: state key-to-fill contrast in the prompt when it
+  matters — 2:1 soft/beauty, 3:1 editorial standard, 4:1 or harder
+  dramatic emo. Softer than 2:1 flattens tattoo texture; harder than
+  4:1 loses shadow detail in black wardrobe.
 
 ### Composition and posing
 
@@ -75,6 +94,13 @@ Pick one recipe per shot and state it; do not mix everything at once.
   sunflower field (ties to Elora's sunshine theme), bedroom mirror,
   street neon. Background stays secondary: blur it (bokeh) unless the
   scene is the point.
+- Posing lines: build an S or C curve through shoulders and hips rather
+  than standing square to camera; weight on the back foot, chin slightly
+  forward and down, hands always doing something (pocket, cuff, chain,
+  hair). Direct in short bursts: one instruction per pose change.
+- Corrective angles: camera slightly above eye level slims the jaw;
+  turning the face a few degrees off the key light sculpts cheekbones;
+  keep the fringe shadow off the eyes unless the emo mood asks for it.
 
 ### Colour grade
 
@@ -111,3 +137,26 @@ lighting matches the chosen recipe. If identity drifted, regenerate with
 the sheet reference rather than sending a different-looking Elion.
 Name choices made for kanzo (pose, location, grade) when he did not
 specify them; keep earlier versions when iterating.
+
+## Learning sources (added 2026-12-18 at kanzo's request)
+
+Modern photography references this skill draws on; consult them when a
+new technique is needed, then fold the usable part into the recipes
+above rather than linking out at generation time:
+
+- Creative Hut, Portrait and Fashion Photography (7 free guides:
+  posing, directing, camera/lighting, portrait types, corrective light):
+  https://creativehut.org/library/portrait-and-fashion-photography/
+- Learnr, Learn Portrait Photography (short lessons: window light,
+  lenses, butterfly/loop/Rembrandt patterns, posing):
+  https://learnr.io/learn/portrait-photography
+- cv.cm photography tutorials (exposure, composition, golden/blue hour,
+  backlit, posing, night; browser portrait camera simulator):
+  https://cv.cm/en/learn/photography/
+- Asian Photography, The Fashion Lighting Playbook (six setups:
+  Paramount, clamshell, Rembrandt, hard light, rim, book light):
+  https://asianphotographyindia.com/tips/the-fashion-lighting-playbook-six-lighting-setups-every-fashion-photographer-should-master-12908842
+- Frame & Focal fashion guides (lighting ratios, lens by shot size,
+  model direction; treat precise benchmark numbers as SEO claims and
+  keep only the principles):
+  https://frameandfocal.com/photography-tips/uncle-jerrys-guide-photographing-fashion-models-237895
