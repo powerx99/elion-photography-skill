@@ -169,10 +169,10 @@ not repeat; pick from the unused list first unless kanzo asks again.
 Used so far (2026-12-18): leaning on wall arms crossed (leather jacket,
 neon alley, story + highlight 😑), hand in pocket adjusting cuff (black
 suit lounge), hand holding chain close-up (clamshell, story + highlight
-😑), highlight cover close-up.
+😑), highlight cover close-up, jacket draped over shoulder (Egypt
+pyramids golden hour, story ratio).
 
 Unused, next in line:
-- Jacket draped over one shoulder, held by the collar, other arm loose.
 - Walking candid toward camera, hoodie/jacket in motion.
 - Seated on steps or rooftop edge, one ankle on the opposite knee.
 - Looking back over the shoulder, body turned away (shows clean back
