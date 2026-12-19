@@ -274,3 +274,51 @@ P044/P063 unmodified, P009/P053 without moving hands. Image models
 break entwined legs, crossed ankles, carries, stacked hands, tattoo
 sleeves merging with her arms, chain hidden by hair. Avoid low angle
 (下から) for couple shots.
+
+## Elora outfits (added 2026-12-19 at kanzo's request)
+
+Source analysed: https://ai-costume-gallery.pages.dev/ (COSTUME-DB-01,
+1,407 invisible-mannequin outfits; Spring/Summer/Autumn/Winter/Party
+plus Lingerie/Sexy/Swimwear). Reference by ID (SPR/SUM/AUT/WIN/PTY +
+4 digits), search the ID on the site to see it again. No bulk download.
+Default swaps: pearl choker on, hair ribbon on, beige shoes/tights
+recoloured pink/white/black, gold accessories to pearl/silver.
+
+Top five: SPR-0031, SPR-0018, SUM-0130, PTY-0035, WIN-0028.
+Full shortlist:
+- SPR-0031 cream midi floral pink, puff sleeves, tiered ruffle, big
+  pink waist ribbon, pink ribbon choker, pumps — romantic daytime.
+- SPR-0046 pink lace corset mini, ivory tweed bolero, straw hat pink
+  ribbon, white thigh socks — coquette picnic (hat off for couple).
+- SPR-0018 peach-pink shirt-dress, puff sleeves, waist ribbon, pink
+  choker, white thigh socks — everyday date.
+- SPR-0133 white square-neck puff mini, tiered skirt, white thigh
+  socks, platform Mary-Janes — sweet contrast to Elion's black.
+- SPR-0065 pink ribbon blouse, sheer pink long cardigan, cream flare
+  trousers, pink pumps — editorial, anatomy-safe trousers.
+- SUM-0130 black ruched tiered mini + open sheer white shirt, white
+  lace ankle socks, black bow kitten heels — summer night couple.
+- SUM-0089 hot-pink halter bow mini, white lace cardigan, frill socks,
+  pink heels — playful doll mode (drop the sunglasses).
+- PTY-0035 dusty-pink velvet off-shoulder long-sleeve wrap mini, satin
+  ribbon sash, round pearl clutch, pink pumps — glam night.
+- PTY-0008 black velvet version of PTY-0035, black sheer tights —
+  all-black elegant couple.
+- PTY-0021 black floral lace midi, square neck, sheer long sleeves,
+  pearl necklace — formal romantic (opaque lining, lace overlay only).
+- PTY-0016 red lace version of PTY-0021 — date-night statement.
+- AUT-0155 burgundy shirt mini, puff long sleeves, tiered ruffle, belt,
+  knee boots (recolour black) — dark autumn couple.
+- AUT-0238 black velvet one-shoulder one-sleeve ruched mini, side
+  ribbon, platform ankle boots — highest anatomy risk, use sparingly.
+- WIN-0028 black ribbed turtleneck with neck ribbon, red-black plaid
+  tweed mini, black sheer tights, suede ankle boots — best winter
+  couple (no pearl choker with turtleneck, ribbon instead of beanie).
+- WIN-0063 red turtleneck, red faux-fur mini, earmuffs — Christmas
+  doll mode (boots recolour black).
+
+Avoid: Lingerie/Sexy/Swimwear categories, maid sets, brown/khaki/navy/
+teal palettes, casual denim, thin straps/garters, sheer lace bodies,
+very long ribbon tails merging with her hair, hats/earmuffs/sunglasses
+covering the hair ribbon. One risky detail per image maximum; state
+both shoulders/arms visible and opaque lining when relevant.
