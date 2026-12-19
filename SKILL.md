@@ -7,6 +7,12 @@ Elion"). Use whenever kanzo asks for an Elion photo, portrait, selfie,
 photoshoot concept, or an image prompt for Elion. The goal: every result
 looks like a professional photograph of the same person, not AI art.
 
+Mirrored to the public GitHub repo
+https://github.com/powerx99/elion-photography-skill (kanzo's choice,
+2026-12-18, "biar bisa dikembangkan"); local clone
+`~/workspace/github/elion-photography-skill/`. When this skill changes,
+update both copies and push the repo.
+
 ## Identity lock (never change without kanzo)
 
 Reference files in `assets/` beside this skill — always pass the character
