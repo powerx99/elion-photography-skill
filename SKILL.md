@@ -209,3 +209,29 @@ the same repo's `docs/` (`docs/index.html` + `docs/foto/*.jpg`, dark
 grid, tap photo for full size). When a new Elion photo is made and
 kanzo approves it for the gallery, add a resized JPG (max 900 px wide)
 to `docs/foto/`, add a card at the top of the grid, commit, push.
+
+## Elora, Elion's couple (added 2026-12-19 at kanzo's request)
+
+Elora (@elora_aracely, "elion wife", sunflower "creating my own
+sunshine") identity lock, analysed from her public profile; full notes
+in `~/workspace/your_files/image/elora/ELORA.md`, sheet in
+`assets/elora-character-sheet.jpg` (pass it as identity reference for
+Elora/couple photos, together with Elion's sheet).
+
+Two modes, pick one per generation, never mix:
+1. Realistic black hair (recent posts, realistic couple): jet-black
+   hip-length hair, wispy fringe, dark brown eyes, natural adult face,
+   black/soft-pink outfits, cinematic.
+2. Doll IMVU blonde (profile pic, pinned couple): platinum/honey-blonde
+   very long waves, doll face, pale grey-blue/green eyes, strong blush,
+   exaggerated hourglass, glam/coquette.
+
+Locked in both: heart-oval face small pointed chin, big almond eyes
+with wing liner and long lashes, straight soft brows, small upturned
+nose, full glossy pink-mauve lips, porcelain dewy skin, high pink blush
+crossing the nose (most consistent trait), very long voluminous hair,
+long almond nude-pink nails, no moles, no tattoos, soft romantic
+coquette mood. Palette pink/black/white/red; camisole dresses, mini
+skirts, corsets, knit sets, fur coats, pearl choker, hair ribbons.
+Couple dynamic: Elora in front smaller and soft, Elion behind/beside
+taller and dark, heads close, matching black outfits.
