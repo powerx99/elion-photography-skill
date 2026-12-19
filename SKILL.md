@@ -160,3 +160,43 @@ above rather than linking out at generation time:
   model direction; treat precise benchmark numbers as SEO claims and
   keep only the principles):
   https://frameandfocal.com/photography-tips/uncle-jerrys-guide-photographing-fashion-models-237895
+
+## Pose library (added 2026-12-18 at kanzo's request)
+
+Poses that fit Elion, grouped by mood. Mark used ones so sessions do
+not repeat; pick from the unused list first unless kanzo asks again.
+
+Used so far (2026-12-18): leaning on wall arms crossed (leather jacket,
+neon alley, story + highlight 😑), hand in pocket adjusting cuff (black
+suit lounge), hand holding chain close-up (clamshell, story + highlight
+😑), highlight cover close-up.
+
+Unused, next in line:
+- Jacket draped over one shoulder, held by the collar, other arm loose.
+- Walking candid toward camera, hoodie/jacket in motion.
+- Seated on steps or rooftop edge, one ankle on the opposite knee.
+- Looking back over the shoulder, body turned away (shows clean back
+  when shirtless or open-backed wardrobe is requested).
+- Hand in hair, fringe pushed back, eyes into camera.
+- Arching arm overhead, bent elbow above head — specifically shows off
+  the sleeve tattoos and physique.
+- Sitting backward on a chair, forearms on the chair back.
+- Turned-body three-quarter portrait, face back to camera.
+- Hands over mouth / hand on face, emo close-up.
+- Soft look away, gaze off camera, thoughtful/romantic.
+- Wardrobe adjust: buttoning jacket, rolling sleeves to reveal tattoos.
+- Reclining on a bed or couch, relaxed, for soft/home mood.
+
+Pose reference sources:
+- The Fashionisto, 13 Male Model Poses:
+  https://www.thefashionisto.com/male-model-poses/
+- Expert Photography, 25 Best Male Poses:
+  https://expertphotography.com/photographers-guide-posing-men-portraits
+- Digital Photography School, How to Pose Men (21 ideas):
+  https://digital-photography-school.com/21-sample-poses-to-get-you-started-with-photographing-men/
+- Shotkit, 23 Male Model Poses: https://shotkit.com/male-poses/
+- Mastin Labs, 10 Best Men Photography Poses (incl. arching arm for
+  tattoos): https://mastinlabs.com/blogs/photoism/10-best-men-photography-poses-tips-and-examples
+- 3D pose tools for angles no photo has: 3D Poser
+  (https://3dposer.com/blog/best-free-pose-reference-tools/), PoseMyArt,
+  JustSketchMe, Posemaniacs.
