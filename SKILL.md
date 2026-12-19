@@ -235,3 +235,42 @@ coquette mood. Palette pink/black/white/red; camisole dresses, mini
 skirts, corsets, knit sets, fur coats, pearl choker, hair ribbons.
 Couple dynamic: Elora in front smaller and soft, Elion behind/beside
 taller and dark, heads close, matching black outfits.
+
+## Couple poses for Elion + Elora (added 2026-12-19 at kanzo's request)
+
+Source analysed: https://ai-pose-gallery.pages.dev/ (POSE-DB-01,
+faceless mannequin line drawings, 288 poses; couple category 2人絡み,
+55 poses, five angles each). Reference format: `2人絡み P051 斜め`.
+Site forbids bulk download/redistribution; use pose numbers as
+reference only. Mannequins are similar height, so always state Elion
+taller, Elora smaller, and offset Elion's head so her long hair does
+not cover his face. Keep hands at waist/back/collarbone, tasteful.
+
+Best fits, in order:
+1. P051 whisper at her ear, cheek touch — Elora front facing camera,
+   Elion behind-side leaning to her ear, hand on her cheek and waist.
+2. P053 back hug standing — Elora leaning back into his chest, his
+   arms around her waist (moved from chest), her hand holding his arm.
+3. P050 tiptoe, one leg kicked back — facing each other, her arms
+   around his neck, his hands at her waist, faces close.
+4. P049 embrace with entwined leg — foreheads near, simplify the leg.
+5. P001 raised knee dance-like embrace, profile/diagonal.
+6. P054 princess carry, her head turned to him (anatomy risk: hands).
+7. P030 playful V-sign to camera, his hands at her waist from behind.
+8. P010 side-sitting on his lap, knees together, forehead to his cheek.
+9. P016 leaning into his chest on his lap, legs crossed over his knee.
+10. P025 sitting side by side, her leaning into his shoulder.
+11. P042 cross-legged lap hug, foreheads touching.
+12. P062 lap facing him, legs around his waist (most intimate; leg risk).
+13. P009 lap facing camera, his hands moved to her waist, diagonal angle.
+14. P057 cuddling lying down, her head on his chest, leg over his thigh.
+15. P056 lying side by side, him propped on elbow looking down at her,
+    diagonal angle only.
+Backups: P008, P036.
+
+Avoid: explicit classifications (騎乗位/後背位/正常位, most 顔寄せ系),
+P052 wrists pinned overhead, P055 leg vertical, P058 between legs,
+P044/P063 unmodified, P009/P053 without moving hands. Image models
+break entwined legs, crossed ankles, carries, stacked hands, tattoo
+sleeves merging with her arms, chain hidden by hair. Avoid low angle
+(下から) for couple shots.
