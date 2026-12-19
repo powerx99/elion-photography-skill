@@ -200,3 +200,12 @@ Pose reference sources:
 - 3D pose tools for angles no photo has: 3D Poser
   (https://3dposer.com/blog/best-free-pose-reference-tools/), PoseMyArt,
   JustSketchMe, Posemaniacs.
+
+## Gallery website (added 2026-12-18 at kanzo's request)
+
+Public gallery of generated Elion photos:
+https://powerx99.github.io/elion-photography-skill/ — GitHub Pages from
+the same repo's `docs/` (`docs/index.html` + `docs/foto/*.jpg`, dark
+grid, tap photo for full size). When a new Elion photo is made and
+kanzo approves it for the gallery, add a resized JPG (max 900 px wide)
+to `docs/foto/`, add a card at the top of the grid, commit, push.
