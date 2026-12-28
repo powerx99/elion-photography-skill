@@ -340,3 +340,10 @@ Korean hush cut variant (kanzo picked Pinterest style 6, 2026-12-28):
 elora-imvu-character-sheet-hush-cut.jpg, jaw-length chestnut hush
 cut, wispy side fringe, fine layers, feathered ends. Reference pin:
 https://id.pinterest.com/pin/1135399756093500434/
+Korean casual outfits for Elora IMVU (kanzo picked Pinterest 1 and 5,
+2026-12-28): elora-imvu-casual-knit-abu.jpg (grey cropped cable-knit
+V-neck, black pleated mini, white socks, loafers, shoulder bag; pin
+https://id.pinterest.com/pin/968414726113039196/) and
+elora-imvu-casual-marun.jpg (maroon sweater white collar, maroon
+plaid pleated mini, loose maroon socks, black platforms; pin
+https://id.pinterest.com/pin/1079456604514906136/).
