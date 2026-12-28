@@ -359,3 +359,9 @@ stylized 3D render, Unreal Engine 5 game cinematic, NOT realistic
 photographs. Smooth stylized skin, sculpted hair, cinematic light.
 Series files: imvu-couple-{kafe,jalan,cermin,taman}-ue5 in
 your_files/image/elion.
+Batik/kebaya couple style (kanzo uploads, 2026-12-28): Elion blue batik
+shirt, white mega mendung wave/spiral motifs, platinum messy hair, stud
+earrings, wristwatch, black trousers. Elora dusty blue-grey lace kebaya
+dress, sheer sleeves, gold brooch, chiffon selendang, black hair low bun
+sanggul wispy fringe white floral hairpin, pearl earrings. Sheets:
+assets/elion-batik-character-sheet.jpg, assets/elora-kebaya-character-sheet.jpg.
