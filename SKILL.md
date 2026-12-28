@@ -336,3 +336,7 @@ identity reference for IMVU-mode photos; do not mix with the realistic
 black-hair Elora mode or tattoo-sleeve Elion mode unless kanzo asks.
 Short-hair variant (kanzo, 2026-12-28): elora-imvu-character-sheet-
 rambut-pendek.jpg, short chestnut bob above shoulders, same dress.
+Korean hush cut variant (kanzo picked Pinterest style 6, 2026-12-28):
+elora-imvu-character-sheet-hush-cut.jpg, jaw-length chestnut hush
+cut, wispy side fringe, fine layers, feathered ends. Reference pin:
+https://id.pinterest.com/pin/1135399756093500434/
