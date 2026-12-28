@@ -322,3 +322,15 @@ teal palettes, casual denim, thin straps/garters, sheer lace bodies,
 very long ribbon tails merging with her hair, hats/earmuffs/sunglasses
 covering the hair ribbon. One risky detail per image maximum; state
 both shoulders/arms visible and opaque lining when relevant.
+
+## IMVU mode sheets (added 2026-12-28 from kanzo's uploads)
+
+Kanzo uploaded IMVU renders: Elora with long wavy chestnut-brown hair,
+green-grey eyes, chocolate-brown satin evening dresses with gold
+jewellery; Elion platinum-blond messy hair in a blue batik shirt and a
+beige three-piece suit with brown tie. Character sheets made from
+them, in assets/: elora-imvu-character-sheet.jpg (brown satin dress,
+choker scarf, thigh slit, gold heels) and
+elion-imvu-character-sheet.jpg (beige suit). Use these sheets as
+identity reference for IMVU-mode photos; do not mix with the realistic
+black-hair Elora mode or tattoo-sleeve Elion mode unless kanzo asks.
