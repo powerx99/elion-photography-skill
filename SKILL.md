@@ -347,3 +347,10 @@ https://id.pinterest.com/pin/968414726113039196/) and
 elora-imvu-casual-marun.jpg (maroon sweater white collar, maroon
 plaid pleated mini, loose maroon socks, black platforms; pin
 https://id.pinterest.com/pin/1079456604514906136/).
+Korean casual outfits for Elion IMVU (kanzo picked Pinterest 8 and 2,
+2026-12-28): elion-imvu-casual-abu-hitam.jpg (grey crewneck sweater,
+wide black trousers, chunky black shoes, crossbody bag; pin
+https://id.pinterest.com/pin/1130122100276159275/) and
+elion-imvu-casual-polo-krem.jpg (cream knit polo, wide pleated taupe
+trousers, black belt, white sneakers; pin
+https://id.pinterest.com/pin/1142577368005632616/).
