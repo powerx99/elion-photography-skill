@@ -334,3 +334,5 @@ choker scarf, thigh slit, gold heels) and
 elion-imvu-character-sheet.jpg (beige suit). Use these sheets as
 identity reference for IMVU-mode photos; do not mix with the realistic
 black-hair Elora mode or tattoo-sleeve Elion mode unless kanzo asks.
+Short-hair variant (kanzo, 2026-12-28): elora-imvu-character-sheet-
+rambut-pendek.jpg, short chestnut bob above shoulders, same dress.
