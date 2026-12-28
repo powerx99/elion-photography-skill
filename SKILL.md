@@ -354,3 +354,8 @@ https://id.pinterest.com/pin/1130122100276159275/) and
 elion-imvu-casual-polo-krem.jpg (cream knit polo, wide pleated taupe
 trousers, black belt, white sneakers; pin
 https://id.pinterest.com/pin/1142577368005632616/).
+IMVU couple style rule (kanzo, 2026-12-28): IMVU couple photos are
+stylized 3D render, Unreal Engine 5 game cinematic, NOT realistic
+photographs. Smooth stylized skin, sculpted hair, cinematic light.
+Series files: imvu-couple-{kafe,jalan,cermin,taman}-ue5 in
+your_files/image/elion.
